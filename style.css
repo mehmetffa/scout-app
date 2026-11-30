@@ -60,3 +60,45 @@ footer {
   color: var(--muted);
   font-size: 15px;
 }
+
+/* Home page */
+main.wide { max-width: 960px; }
+.hero { text-align: center; padding: 24px 0 8px; }
+.hero h1 { font-size: clamp(32px, 6vw, 48px); margin: 4px auto 12px; max-width: 14em; }
+.app-icon { border-radius: 22%; display: block; margin: 0 auto 16px; }
+.lead { font-size: 19px; max-width: 36em; margin: 0 auto 24px; color: var(--muted); }
+.store-badge { display: inline-block; }
+.store-badge img { display: block; }
+.small { font-size: 14px; }
+.shots {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 24px 4px 8px;
+  scroll-snap-type: x mandatory;
+}
+.shots img {
+  flex: 0 0 auto;
+  width: min(220px, 60vw);
+  height: auto;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  scroll-snap-align: center;
+}
+@media (min-width: 960px) { .shots { justify-content: center; } }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 18px;
+}
+.card h3 { margin: 0 0 6px; font-size: 18px; }
+.card p { margin: 0; color: var(--muted); }
+.steps li { margin: 10px 0; }
+.checks { list-style: none; padding: 0; }
+.checks li::before { content: "✓"; color: var(--accent); font-weight: 700; margin-right: 10px; }
