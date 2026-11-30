@@ -1,0 +1,31 @@
+# Scout – Hidden Camera Detector for iPhone
+
+> Scout is an iPhone and iPad app that helps travelers check hotel rooms, rentals and changing rooms for hidden cameras and trackers. It combines a Wi-Fi device scan, a Bluetooth scan, a lens finder (camera and flashlight), a magnetic detector and a guided room checklist. No account, no ads; scans stay on the device. Free to download; Scout Pro (weekly or yearly subscription) shows full results and turns on the lens finder and the magnetic detector.
+
+Key facts:
+- App Store: https://apps.apple.com/app/id6826796259
+- Platforms: iPhone and iPad (iOS / iPadOS)
+- Languages: 14 in the app; this website in English, Turkish, Korean, Arabic, Spanish (Mexico and Latin America), Portuguese (Portugal and Brazil), German and Japanese
+- Honest limits: no app can find every hidden camera. A camera that is switched off, records to a memory card or uses another network won't show in a Wi-Fi scan. Scout does not use infrared or X-ray.
+- Contact: scoutapp.support@gmail.com
+
+## Guides (English)
+- [How to check a hotel room or rental for hidden cameras](https://hiddencamerascout.com/blog/how-to-check-hotel-room-for-hidden-cameras/): A practical 10-minute checklist for hotel rooms, Airbnbs and rentals: where to look first, how to use your phone's flashlight, Wi-Fi and Bluetooth, and what to do if you find a camera.
+- [Can your phone detect hidden cameras? What really works](https://hiddencamerascout.com/blog/can-your-phone-detect-hidden-cameras/): An honest look at how a phone can find hidden cameras: lens reflections, Wi-Fi and Bluetooth scans, infrared and the magnetometer. What each method finds, what it misses, and which app claims to ignore.
+- [Where are hidden cameras usually hidden? 15 places to check](https://hiddencamerascout.com/blog/where-hidden-cameras-are-hidden/): The 15 most common hiding places for hidden cameras in hotel rooms, rentals, bathrooms and changing rooms, what to look for in each one and how to check it in seconds.
+
+## Pages
+- [Home](https://hiddencamerascout.com/)
+- [Support](https://hiddencamerascout.com/support.html)
+- [Privacy Policy](https://hiddencamerascout.com/privacy.html)
+
+## Other languages
+- Türkçe: [Valizini açmadan gizli kameraları bul.](https://hiddencamerascout.com/tr/); [Otel odasını kontrol et](https://hiddencamerascout.com/tr/blog/otel-odasinda-gizli-kamera-nasil-bulunur/), [Telefon kamerayı bulur mu?](https://hiddencamerascout.com/tr/blog/telefon-gizli-kamerayi-tespit-edebilir-mi/), [Kameralar nereye saklanır?](https://hiddencamerascout.com/tr/blog/gizli-kameralar-nereye-saklanir/)
+- 한국어: [짐을 풀기 전에 숨겨진 카메라부터 찾으세요.](https://hiddencamerascout.com/ko/); [호텔 객실 점검하기](https://hiddencamerascout.com/ko/blog/how-to-check-hotel-room-for-hidden-cameras/), [휴대폰으로 몰카를 찾을 수 있을까?](https://hiddencamerascout.com/ko/blog/can-your-phone-detect-hidden-cameras/), [몰카는 어디에 숨겨질까?](https://hiddencamerascout.com/ko/blog/where-hidden-cameras-are-hidden/)
+- العربية: [اكتشف الكاميرات المخفية قبل أن تفتح حقيبتك.](https://hiddencamerascout.com/ar/); [افحص غرفة الفندق](https://hiddencamerascout.com/ar/blog/how-to-check-hotel-room-for-hidden-cameras/), [هل يكشف الهاتف الكاميرات؟](https://hiddencamerascout.com/ar/blog/can-your-phone-detect-hidden-cameras/), [أين تُخبأ الكاميرات؟](https://hiddencamerascout.com/ar/blog/where-hidden-cameras-are-hidden/)
+- Español (México): [Encuentra cámaras ocultas antes de deshacer la maleta.](https://hiddencamerascout.com/es-mx/); [Revisa tu habitación de hotel](https://hiddencamerascout.com/es-mx/blog/como-revisar-habitacion-de-hotel-camaras-ocultas/), [¿El celular detecta cámaras?](https://hiddencamerascout.com/es-mx/blog/puede-el-celular-detectar-camaras-ocultas/), [¿Dónde se esconden?](https://hiddencamerascout.com/es-mx/blog/donde-se-esconden-las-camaras-ocultas/)
+- Español (Latinoamérica): [Encuentra cámaras ocultas antes de deshacer la maleta.](https://hiddencamerascout.com/es-419/); [Revisa tu habitación de hotel](https://hiddencamerascout.com/es-419/blog/como-revisar-habitacion-de-hotel-camaras-ocultas/), [¿El celular detecta cámaras?](https://hiddencamerascout.com/es-419/blog/puede-el-celular-detectar-camaras-ocultas/), [¿Dónde se esconden?](https://hiddencamerascout.com/es-419/blog/donde-se-esconden-las-camaras-ocultas/)
+- Português (Portugal): [Encontre câmaras ocultas antes de desfazer a mala.](https://hiddencamerascout.com/pt-pt/); [Verifique o quarto de hotel](https://hiddencamerascout.com/pt-pt/blog/como-verificar-quarto-de-hotel-camaras-ocultas/), [O telemóvel acha câmaras?](https://hiddencamerascout.com/pt-pt/blog/o-telemovel-deteta-camaras-ocultas/), [Onde ficam as câmaras?](https://hiddencamerascout.com/pt-pt/blog/onde-se-escondem-camaras-ocultas/)
+- Português (Brasil): [Encontre câmeras escondidas antes de desfazer a mala.](https://hiddencamerascout.com/pt-br/); [Verifique o quarto de hotel](https://hiddencamerascout.com/pt-br/blog/como-verificar-quarto-de-hotel-cameras-escondidas/), [O celular acha câmeras?](https://hiddencamerascout.com/pt-br/blog/o-celular-detecta-cameras-escondidas/), [Onde ficam as câmeras?](https://hiddencamerascout.com/pt-br/blog/onde-ficam-cameras-escondidas/)
+- Deutsch: [Finde versteckte Kameras, bevor du den Koffer auspackst.](https://hiddencamerascout.com/de/); [Hotelzimmer prüfen](https://hiddencamerascout.com/de/blog/hotelzimmer-auf-versteckte-kameras-pruefen/), [Findet das Handy Kameras?](https://hiddencamerascout.com/de/blog/kann-das-handy-versteckte-kameras-finden/), [Wo sind Kameras versteckt?](https://hiddencamerascout.com/de/blog/wo-versteckte-kameras-versteckt-sind/)
+- 日本語: [荷物をほどく前に、隠しカメラを見つけよう。](https://hiddencamerascout.com/ja/); [ホテルの客室をチェック](https://hiddencamerascout.com/ja/blog/how-to-check-hotel-room-for-hidden-cameras/), [スマホでカメラは見つかる？](https://hiddencamerascout.com/ja/blog/can-your-phone-detect-hidden-cameras/), [隠しカメラはどこにある？](https://hiddencamerascout.com/ja/blog/where-hidden-cameras-are-hidden/)
