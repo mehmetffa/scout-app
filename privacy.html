@@ -104,6 +104,7 @@
 <li>No account, no ads, no tracking.</li>
 <li>Your scans, photos, room checks and the Wi-Fi name stay on your iPhone. We never receive them.</li>
 <li>To sell and manage subscriptions, the app uses Adapty, which receives your purchase history, a device identifier and basic paywall events, and how far you got in the app. This data is not linked to your name or e-mail, and it isn't used to track you.</li>
+<li>To see which of our own ads bring people to the app, the app uses Google Analytics for Firebase outside the EEA, the UK and Switzerland. It receives a random app ID, app opens, your first finished scan and subscription events, but no advertising identifier.</li>
 </ul>
 <h2>Information that stays on your device</h2>
 <p>The following is created and stored only on your iPhone. It is never sent to us or to anyone else:</p>
@@ -131,12 +132,21 @@
 <li><strong>A device identifier:</strong> a random ID that Adapty creates for each installation and Apple's identifier for vendor (IDFV).</li>
 <li><strong>Product interaction:</strong> events such as a paywall being shown or a purchase being started, and how far you got in the app: whether you allowed local network and location access, how onboarding ended, whether you started and finished a scan (Wi‑Fi or Bluetooth), how many scans you finished, whether a scan found a device that needs attention, and which plan you tapped. Scan contents such as device names, addresses or your Wi‑Fi name are never sent.</li>
 </ul>
-<p>We use this information only to provide the subscription (unlocking Pro) and for aggregated analytics about purchases. It is not linked to your identity, it isn't used for advertising, and it isn't sold. We have turned off collection of the advertising identifier (IDFA) and of IP addresses in Adapty. Adapty keeps this data under its own privacy policy and data processing terms.</p>
+<p>We use this information only to provide the subscription (unlocking Pro) and for aggregated analytics about purchases. It is not linked to your identity, it isn't used to show you ads, and it isn't sold. Outside the EEA, the UK and Switzerland, Adapty also passes subscription events to Google Analytics for Firebase so we can measure our own ads (see below). We have turned off collection of the advertising identifier (IDFA) and of IP addresses in Adapty. Adapty keeps this data under its own privacy policy and data processing terms.</p>
+<h2>Measuring our ads</h2>
+<p>We advertise Scout with Google Ads. To see which ads bring people who install the app and subscribe, the app uses <a href="https://policies.google.com/privacy">Google Analytics for Firebase</a> (Google LLC). It is used only when your iPhone's region is outside the European Economic Area, the United Kingdom and Switzerland; there the app doesn't start it at all. Google Analytics receives:</p>
+<ul>
+<li><strong>A random app ID:</strong> an ID that Firebase creates for each installation. It isn't the advertising identifier (IDFA) or the identifier for vendor (IDFV); the app collects neither and never asks for permission to track you.</li>
+<li><strong>App events:</strong> app opens and sessions, how long the app is used, updates, and that you finished your first scan (only that it happened, not what was found).</li>
+<li><strong>Subscription events:</strong> sent by Adapty, such as a subscription starting, renewing or being refunded, with its price.</li>
+<li><strong>Device and app details:</strong> such as the iPhone model, iOS version, app version, language and an approximate location (country or city) that Google derives from the connection.</li>
+</ul>
+<p>We see this data only as totals, for example how many subscriptions a campaign brought. Ads are attributed with Apple's privacy-preserving SKAdNetwork. Google keeps this data under its own privacy policy; we keep event data in Google Analytics for 2 months.</p>
 <h2>What we don't do</h2>
 <ul>
 <li>We don't track you across apps or websites, and we don't show ads.</li>
 <li>We don't sell or share personal information.</li>
-<li>We don't use analytics, crash-reporting or advertising SDKs other than Adapty.</li>
+<li>Apart from Adapty and Google Analytics for Firebase (both described above), we don't use analytics, crash-reporting or advertising SDKs.</li>
 </ul>
 <h2>This website</h2>
 <p>This website doesn't use cookies, analytics or advertising. It is hosted on GitHub Pages, which may keep standard server logs, such as IP addresses, for security.</p>

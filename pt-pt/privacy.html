@@ -103,7 +103,8 @@
 <ul>
 <li>Sem conta, sem anúncios, sem rastreamento.</li>
 <li>Suas análises, fotos, inspeções do quarto e o nome do seu Wi‑Fi ficam no seu iPhone. Eles nunca chegam até nós.</li>
-<li>Para vender e gerir subscrições, a app utiliza o Adapty. O Adapty recebe seu histórico de compras, um identificador do aparelho eventos básicos do ecrã de subscrição e até onde chegou na app. Eles não são vinculados ao seu nome ou e-mail e não são usados para rastrear você.</li>
+<li>Para vender e gerir subscrições, a app utiliza o Adapty. O Adapty recebe seu histórico de compras, um identificador do aparelho, eventos básicos do ecrã de subscrição e até onde chegou na app. Eles não são vinculados ao seu nome ou e-mail e não são usados para rastrear você.</li>
+<li>Para saber quais dos nossos próprios anúncios trazem pessoas para a app, fora do EEE, do Reino Unido e da Suíça a app utiliza o Google Analytics for Firebase. Este recebe um ID aleatório da app, as aberturas da app, a sua primeira análise concluída e eventos de subscrição, mas nenhum identificador de publicidade.</li>
 </ul>
 <h2>Informações que ficam no seu aparelho</h2>
 <p>Os itens abaixo são criados e guardados só no seu iPhone e nunca são enviados para nós nem para ninguém:</p>
@@ -125,18 +126,27 @@
 <p>Você pode alterar essas permissões a qualquer momento na app Definições do iOS.</p>
 <h2>Informações para subscrições</h2>
 <p>A Apple processa os pagamentos. Não recebemos seu nome, e-mail, dados de pagamento nem sua Conta Apple.</p>
-<p>Para verificar se você tnuma subscrição ativa e entender como o ecrã de subscrição funciona, a app usa o <a href="https://adapty.io/privacy">Adapty</a> (Adapty Tech Inc.), um serviço de gestão de subscrições. O Adapty recebe:</p>
+<p>Para verificar se tem uma subscrição ativa e entender como o ecrã de subscrição funciona, a app usa o <a href="https://adapty.io/privacy">Adapty</a> (Adapty Tech Inc.), um serviço de gestão de subscrições. O Adapty recebe:</p>
 <ul>
 <li><strong>Histórico de compras:</strong> qual subscrição você comprou, quando e o estado dela (por exemplo, renovada, cancelada ou reembolsada).</li>
 <li><strong>Um identificador do aparelho:</strong> um ID aleatório que o Adapty cria para cada instalação e o identificador de fornecedor da Apple (IDFV).</li>
 <li><strong>Interação com o produto:</strong> eventos como a exibição do ecrã de subscrição ou o início de uma compra, e até onde chegou na app: se permitiu o acesso à rede local e à localização, como terminou a introdução, se iniciou e concluiu uma análise (Wi‑Fi ou Bluetooth), quantas análises concluiu, se uma análise encontrou um dispositivo que merece atenção e em que plano tocou. O conteúdo das análises, como nomes de dispositivos, endereços ou o nome da sua rede Wi‑Fi, nunca é enviado.</li>
 </ul>
-<p>Usamos essas informações só para fornecer sua subscrição (liberar o Pro) e para análises agregadas das compras. Elas não são vinculadas à sua identidade, não são usadas para publicidade e não são vendidas. Desativamos no Adapty a coleta do identificador de publicidade (IDFA) e de endereços IP. O Adapty guarda esses dados de acordo com a própria política de privacidade e termos de tratamento de dados.</p>
+<p>Usamos essas informações só para fornecer sua subscrição (liberar o Pro) e para análises agregadas das compras. Elas não são vinculadas à sua identidade, não são usadas para lhe mostrar anúncios e não são vendidas. Fora do EEE, do Reino Unido e da Suíça, o Adapty também envia os eventos de subscrição para o Google Analytics for Firebase, para que possamos medir os nossos próprios anúncios (ver abaixo). Desativamos no Adapty a coleta do identificador de publicidade (IDFA) e de endereços IP. O Adapty guarda esses dados de acordo com a própria política de privacidade e termos de tratamento de dados.</p>
+<h2>Como medimos os nossos anúncios</h2>
+<p>Anunciamos o Scout com o Google Ads. Para saber que anúncios trazem pessoas que instalam a app e fazem uma subscrição, a app utiliza o <a href="https://policies.google.com/privacy">Google Analytics for Firebase</a> (Google LLC). Só é utilizado quando a região do seu iPhone está fora do Espaço Económico Europeu, do Reino Unido e da Suíça; nessas regiões a app nem sequer o inicia. O Google Analytics recebe:</p>
+<ul>
+<li><strong>Um ID aleatório da app:</strong> um ID que o Firebase cria para cada instalação. Não é o identificador de publicidade (IDFA) nem o identificador de fornecedor (IDFV); a app não recolhe nenhum dos dois e nunca pede autorização para o rastrear.</li>
+<li><strong>Eventos da app:</strong> aberturas e sessões, durante quanto tempo a app é utilizada, atualizações e que concluiu a sua primeira análise (apenas que aconteceu, não o que foi encontrado).</li>
+<li><strong>Eventos de subscrição:</strong> enviados pelo Adapty, como o início, a renovação ou o reembolso de uma subscrição, com o respetivo preço.</li>
+<li><strong>Dados do dispositivo e da app:</strong> como o modelo do iPhone, a versão do iOS, a versão da app, o idioma e uma localização aproximada (país ou cidade) que a Google deduz a partir da ligação.</li>
+</ul>
+<p>Só vemos estes dados como totais, por exemplo quantas subscrições uma campanha trouxe. Os anúncios são atribuídos com o SKAdNetwork, o sistema da Apple que protege a privacidade. A Google guarda estes dados ao abrigo da sua própria política de privacidade; mantemos os dados de eventos no Google Analytics durante 2 meses.</p>
 <h2>O que não fazemos</h2>
 <ul>
 <li>Não rastreamos você entre apps ou sites e não mostramos anúncios.</li>
 <li>Não vendemos nem compartilhamos informações pessoais.</li>
-<li>Não usamos SDKs de análise, relatório de falhas ou publicidade além do Adapty.</li>
+<li>Além do Adapty e do Google Analytics for Firebase (ambos descritos acima), não utilizamos SDKs de análise, relatórios de falhas ou publicidade.</li>
 </ul>
 <h2>Este site</h2>
 <p>Este site não usa cookies, análise nem publicidade. Ele é hospedado no GitHub Pages; o GitHub pode guardar registos padrão do servidor, como endereços IP, por motivos de segurança.</p>

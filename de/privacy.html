@@ -103,7 +103,8 @@
 <ul>
 <li>Kein Konto, keine Werbung, kein Tracking.</li>
 <li>Deine Scans, Fotos, Raumchecks und dein WLAN-Name bleiben auf deinem iPhone. Sie erreichen uns nie.</li>
-<li>Für den Verkauf und die Verwaltung von Abos nutzt die App Adapty. Adapty erhält deine Kaufhistorie, eine Gerätekennung grundlegende Paywall-Ereignisse und wie weit du in der App gekommen bist. Diese werden nicht mit deinem Namen oder deiner E-Mail-Adresse verknüpft und nicht zum Tracking genutzt.</li>
+<li>Für den Verkauf und die Verwaltung von Abos nutzt die App Adapty. Adapty erhält deine Kaufhistorie, eine Gerätekennung, grundlegende Paywall-Ereignisse und wie weit du in der App gekommen bist. Diese werden nicht mit deinem Namen oder deiner E-Mail-Adresse verknüpft und nicht zum Tracking genutzt.</li>
+<li>Um zu sehen, welche unserer eigenen Anzeigen Menschen zur App bringen, nutzt die App außerhalb des EWR, des Vereinigten Königreichs und der Schweiz Google Analytics for Firebase. Es erhält eine zufällige App-ID, App-Starts, deinen ersten abgeschlossenen Scan und Abo-Ereignisse, aber keine Werbe-ID.</li>
 </ul>
 <h2>Informationen, die auf deinem Gerät bleiben</h2>
 <p>Folgendes wird nur auf deinem iPhone erstellt und gespeichert und nie an uns oder andere gesendet:</p>
@@ -131,12 +132,21 @@
 <li><strong>Eine Gerätekennung:</strong> eine zufällige ID, die Adapty für jede Installation erzeugt, und Apples Kennung für Anbieter (IDFV).</li>
 <li><strong>Produktinteraktion:</strong> Ereignisse wie das Anzeigen der Paywall oder das Starten eines Kaufs sowie wie weit du in der App gekommen bist: ob du den Zugriff auf das lokale Netzwerk und den Standort erlaubt hast, wie die Einführung endete, ob du einen Scan (WLAN oder Bluetooth) gestartet und beendet hast, wie viele Scans du beendet hast, ob ein Scan ein prüfenswertes Gerät gefunden hat und welchen Tarif du angetippt hast. Scan-Inhalte wie Gerätenamen, Adressen oder dein WLAN-Name werden nie gesendet.</li>
 </ul>
-<p>Wir nutzen diese Informationen nur, um dein Abo bereitzustellen (Pro freizuschalten) und für zusammengefasste Auswertungen der Käufe. Sie werden nicht mit deiner Identität verknüpft, nicht für Werbung genutzt und nicht verkauft. Wir haben in Adapty die Erfassung der Werbe-ID (IDFA) und von IP-Adressen deaktiviert. Adapty speichert diese Daten gemäß seiner eigenen Datenschutzrichtlinie und seinen Bedingungen zur Auftragsverarbeitung.</p>
+<p>Wir nutzen diese Informationen nur, um dein Abo bereitzustellen (Pro freizuschalten) und für zusammengefasste Auswertungen der Käufe. Sie werden nicht mit deiner Identität verknüpft, nicht dazu genutzt, dir Werbung zu zeigen, und nicht verkauft. Außerhalb des EWR, des Vereinigten Königreichs und der Schweiz gibt Adapty Abo-Ereignisse außerdem an Google Analytics for Firebase weiter, damit wir unsere eigenen Anzeigen messen können (siehe unten). Wir haben in Adapty die Erfassung der Werbe-ID (IDFA) und von IP-Adressen deaktiviert. Adapty speichert diese Daten gemäß seiner eigenen Datenschutzrichtlinie und seinen Bedingungen zur Auftragsverarbeitung.</p>
+<h2>Messung unserer Anzeigen</h2>
+<p>Wir bewerben Scout mit Google Ads. Um zu sehen, welche Anzeigen Menschen bringen, die die App installieren und ein Abo abschließen, nutzt die App <a href="https://policies.google.com/privacy">Google Analytics for Firebase</a> (Google LLC). Es wird nur verwendet, wenn die Region deines iPhones außerhalb des Europäischen Wirtschaftsraums, des Vereinigten Königreichs und der Schweiz liegt; dort startet die App es gar nicht. Google Analytics erhält:</p>
+<ul>
+<li><strong>Eine zufällige App-ID:</strong> eine ID, die Firebase für jede Installation erstellt. Sie ist weder die Werbe-ID (IDFA) noch die ID für Anbieter (IDFV); die App erfasst keine von beiden und fragt nie nach der Erlaubnis, dich zu tracken.</li>
+<li><strong>App-Ereignisse:</strong> App-Starts und Sitzungen, wie lange die App genutzt wird, Updates und dass du deinen ersten Scan abgeschlossen hast (nur dass es passiert ist, nicht was gefunden wurde).</li>
+<li><strong>Abo-Ereignisse:</strong> von Adapty gesendet, zum Beispiel dass ein Abo beginnt, verlängert oder erstattet wird, mit seinem Preis.</li>
+<li><strong>Geräte- und App-Angaben:</strong> etwa iPhone-Modell, iOS-Version, App-Version, Sprache und ein ungefährer Standort (Land oder Stadt), den Google aus der Verbindung ableitet.</li>
+</ul>
+<p>Wir sehen diese Daten nur als Summen, zum Beispiel wie viele Abos eine Kampagne gebracht hat. Anzeigen werden mit Apples datenschutzfreundlichem SKAdNetwork zugeordnet. Google speichert diese Daten gemäß seiner eigenen Datenschutzerklärung; Ereignisdaten bewahren wir in Google Analytics 2 Monate lang auf.</p>
 <h2>Was wir nicht tun</h2>
 <ul>
 <li>Wir verfolgen dich nicht über Apps oder Websites hinweg und zeigen keine Werbung.</li>
 <li>Wir verkaufen oder teilen keine personenbezogenen Daten.</li>
-<li>Außer Adapty nutzen wir keine SDKs für Analyse, Absturzberichte oder Werbung.</li>
+<li>Außer Adapty und Google Analytics for Firebase (beide oben beschrieben) nutzen wir keine SDKs für Analyse, Absturzberichte oder Werbung.</li>
 </ul>
 <h2>Diese Website</h2>
 <p>Diese Website verwendet keine Cookies, keine Analyse und keine Werbung. Sie wird über GitHub Pages bereitgestellt; GitHub kann aus Sicherheitsgründen übliche Server-Logs wie IP-Adressen speichern.</p>

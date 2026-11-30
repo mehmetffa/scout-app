@@ -104,6 +104,7 @@
 <li>Hesap yok, reklam yok, takip yok.</li>
 <li>Taramaların, fotoğrafların, oda kontrollerin ve Wi‑Fi adı iPhone'unda kalır. Bunlar bize hiçbir zaman ulaşmaz.</li>
 <li>Abonelikleri satmak ve yönetmek için uygulama Adapty'yi kullanır. Adapty satın alma geçmişini, bir cihaz tanımlayıcısını ve temel ödeme ekranı olaylarını ve uygulamada ne kadar ilerlediğini alır. Bu veriler adına veya e-posta adresine bağlanmaz ve seni takip etmek için kullanılmaz.</li>
+<li>Kendi reklamlarımızdan hangilerinin uygulamaya kişi getirdiğini görmek için uygulama, AEA, Birleşik Krallık ve İsviçre dışında Google Analytics for Firebase'i kullanır. Firebase rastgele bir uygulama kimliği, uygulama açılışlarını, ilk tamamlanan taramanı ve abonelik olaylarını alır; reklam tanımlayıcısı almaz.</li>
 </ul>
 <h2>Cihazında kalan bilgiler</h2>
 <p>Aşağıdakiler yalnızca iPhone'unda oluşturulur ve saklanır. Bize veya başka birine asla gönderilmez:</p>
@@ -131,12 +132,21 @@
 <li><strong>Bir cihaz tanımlayıcısı:</strong> Adapty'nin her kurulum için oluşturduğu rastgele bir kimlik ve Apple'ın satıcı tanımlayıcısı (IDFV).</li>
 <li><strong>Ürün etkileşimi:</strong> ödeme ekranının gösterilmesi veya bir satın alma işleminin başlatılması gibi olaylar ve uygulamada ne kadar ilerlediğin: yerel ağ ve konum iznini verip vermediğin, tanıtımın nasıl bittiği, bir tarama (Wi‑Fi veya Bluetooth) başlatıp bitirip bitirmediğin, kaç tarama bitirdiğin, bir taramanın dikkat gerektiren bir cihaz bulup bulmadığı ve hangi plana dokunduğun. Cihaz adları, adresler veya Wi‑Fi adın gibi tarama içerikleri asla gönderilmez.</li>
 </ul>
-<p>Bu bilgileri yalnızca aboneliği sağlamak (Pro'yu açmak) ve satın almalarla ilgili toplu analizler için kullanırız. Kimliğine bağlanmaz, reklam için kullanılmaz ve satılmaz. Adapty'de reklam tanımlayıcısının (IDFA) ve IP adreslerinin toplanmasını kapattık. Adapty bu verileri kendi gizlilik politikası ve veri işleme koşulları kapsamında saklar.</p>
+<p>Bu bilgileri yalnızca aboneliği sağlamak (Pro'yu açmak) ve satın almalarla ilgili toplu analizler için kullanırız. Kimliğine bağlanmaz, sana reklam göstermek için kullanılmaz ve satılmaz. AEA, Birleşik Krallık ve İsviçre dışında Adapty, kendi reklamlarımızı ölçebilmemiz için abonelik olaylarını Google Analytics for Firebase'e de iletir (aşağıya bak). Adapty'de reklam tanımlayıcısının (IDFA) ve IP adreslerinin toplanmasını kapattık. Adapty bu verileri kendi gizlilik politikası ve veri işleme koşulları kapsamında saklar.</p>
+<h2>Reklamlarımızı ölçme</h2>
+<p>Scout'un reklamını Google Ads ile yapıyoruz. Hangi reklamların uygulamayı yükleyip abone olan kişiler getirdiğini görmek için uygulama <a href="https://policies.google.com/privacy">Google Analytics for Firebase</a>'i (Google LLC) kullanır. Yalnızca iPhone'unun bölgesi Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre dışındaysa kullanılır; bu bölgelerde uygulama onu hiç başlatmaz. Google Analytics şunları alır:</p>
+<ul>
+<li><strong>Rastgele bir uygulama kimliği:</strong> Firebase'in her kurulum için oluşturduğu bir kimlik. Reklam tanımlayıcısı (IDFA) veya satıcı tanımlayıcısı (IDFV) değildir; uygulama ikisini de toplamaz ve seni takip etmek için hiçbir zaman izin istemez.</li>
+<li><strong>Uygulama olayları:</strong> uygulama açılışları ve oturumlar, uygulamanın ne kadar kullanıldığı, güncellemeler ve ilk taramanı bitirdiğin (yalnızca bunun olduğu, ne bulunduğu değil).</li>
+<li><strong>Abonelik olayları:</strong> Adapty tarafından gönderilir; örneğin bir aboneliğin başlaması, yenilenmesi veya iade edilmesi ve fiyatı.</li>
+<li><strong>Cihaz ve uygulama bilgileri:</strong> iPhone modeli, iOS sürümü, uygulama sürümü, dil ve Google'ın bağlantıdan çıkardığı yaklaşık konum (ülke veya şehir) gibi.</li>
+</ul>
+<p>Bu verileri yalnızca toplamlar olarak görürüz; örneğin bir kampanyanın kaç abonelik getirdiği. Reklamlar, Apple'ın gizliliği koruyan SKAdNetwork sistemiyle eşleştirilir. Google bu verileri kendi gizlilik politikası kapsamında saklar; olay verilerini Google Analytics'te 2 ay tutarız.</p>
 <h2>Yapmadıklarımız</h2>
 <ul>
 <li>Seni uygulamalar veya web siteleri arasında takip etmeyiz ve reklam göstermeyiz.</li>
 <li>Kişisel bilgileri satmayız veya paylaşmayız.</li>
-<li>Adapty dışında analiz, hata raporlama veya reklam SDK'sı kullanmayız.</li>
+<li>Adapty ve Google Analytics for Firebase (ikisi de yukarıda anlatıldı) dışında analiz, hata raporlama veya reklam SDK'sı kullanmayız.</li>
 </ul>
 <h2>Bu web sitesi</h2>
 <p>Bu web sitesi çerez, analiz veya reklam kullanmaz. Site GitHub Pages üzerinde barındırılır; GitHub güvenlik amacıyla IP adresleri gibi standart sunucu kayıtlarını tutabilir.</p>
